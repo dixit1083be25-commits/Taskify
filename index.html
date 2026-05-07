@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A professional, modern Todo List application built with vanilla web technologies.">
+    <title>Taskify</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="nav-brand" style="gap: 0.75rem;">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="logo-text" style="letter-spacing: 0.5px; font-weight: 700;">Taskify</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="features.html">Features</a>
+            <a href="todo.html">Todo</a>
+
+
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html" class="btn btn-primary" style="padding: 0.5rem 1rem;">Sign Up</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
+    </nav>
+
+    <main>
+        <section class="hero glass-card">
+            <h1>Organize Your Life with Taskify</h1>
+            <p>A beautiful, lightning-fast, and secure way to manage your daily tasks. Experience a modern workflow with
+                zero distractions.</p>
+            <div class="hero-buttons">
+                <a href="signup.html" class="btn btn-primary">Get Started for Free</a>
+                <a href="features.html" class="btn" style="background: var(--card-border);">Learn More</a>
+            </div>
+        </section>
+
+        <section class="feature-grid">
+            <div class="glass-card feature-card">
+                <h3>🔒 Secure Storage</h3>
+                <p>Your tasks are saved securely in your browser using local storage. Only you have access to your data.
+                </p>
+            </div>
+            <div class="glass-card feature-card">
+                <h3>✨ Beautiful UI</h3>
+                <p>Enjoy a distraction-free experience with our modern glassmorphism design and dark mode support.</p>
+            </div>
+            <div class="glass-card feature-card">
+                <h3>⚡ Lightning Fast</h3>
+                <p>Built with pure HTML, CSS, and vanilla JavaScript. No heavy frameworks, just pure performance.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

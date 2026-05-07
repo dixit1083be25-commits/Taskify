@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Features of the Taskify Todo App.">
+    <title>Features - Taskify</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-brand" style="gap: 0.75rem;">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text" style="letter-spacing: 0.5px; font-weight: 700;">Taskify</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="todo.html">Todo</a>
+            <a href="features.html">Features</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html" class="btn btn-primary" style="padding: 0.5rem 1rem;">Sign Up</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
+    </nav>
+
+    <main>
+        <section class="glass-card" style="max-width: 800px; width: 100%;">
+            <h1 class="mb-4 text-center" style="color: var(--primary-color);">Powerful Features</h1>
+            
+            <div class="feature-grid" style="margin-top: 1rem;">
+                <div>
+                    <h3 class="mb-2">🌓 Dark & Light Modes</h3>
+                    <p class="text-muted">Easily toggle between a sleek dark theme for night-time productivity and a crisp light theme for daytime clarity.</p>
+                </div>
+                <div>
+                    <h3 class="mb-2">🛡️ User Accounts</h3>
+                    <p class="text-muted">Create your personal account. Your tasks are tied to your specific email address, keeping your lists separate and secure.</p>
+                </div>
+                <div>
+                    <h3 class="mb-2">🎯 Task Filtering</h3>
+                    <p class="text-muted">Focus on what matters. Filter your tasks by 'All', 'Completed', or 'Pending' with a single click.</p>
+                </div>
+                <div>
+                    <h3 class="mb-2">💾 Persistent Storage</h3>
+                    <p class="text-muted">Never lose a task again. Your data is automatically saved locally so it's always there when you come back.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="signup.html" class="btn btn-primary">Try It Now</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

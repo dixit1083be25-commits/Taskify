@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Taskify Todo App">
+    <title>My Tasks - Taskify</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-brand" style="gap: 0.75rem;">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text" style="letter-spacing: 0.5px; font-weight: 700;">Taskify</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="todo.html">Todo</a>
+            <a href="features.html">Features</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
+    </nav>
+
+    <main>
+        <div class="todo-container">
+            <div class="glass-card">
+                <div class="todo-header">
+                    <h2 id="userGreeting">My Todo List</h2>
+                </div>
+                
+                <!-- TABS (Acting as Pages) -->
+                <div class="todo-tabs" style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem; justify-content: center;">
+                    <button class="filter-btn active" data-filter="all">All Tasks</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+
+                <!-- SEARCH SECTION -->
+                <div id="searchSection" style="margin-bottom: 1.5rem;">
+                    <div style="position: relative;">
+                        <input type="text" id="searchInput" class="form-control" placeholder="Search tasks by name..." style="padding-left: 2.5rem;">
+                        <span style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-muted);">🔍</span>
+                    </div>
+                </div>
+                
+                <!-- ADD TASK & REMINDER SECTION -->
+                <div id="taskInputSection" class="todo-input-wrapper" style="flex-direction: column;">
+                    <div style="display: flex; gap: 0.5rem; width: 100%;">
+                        <input type="text" id="todoInput" class="form-control" placeholder="What needs to be done?">
+                        <button id="addBtn" class="btn btn-primary">Add Task</button>
+                    </div>
+                    <div class="reminder-inputs" style="display: flex; gap: 0.5rem; width: 100%; margin-top: 0.5rem;">
+                        <input type="date" id="reminderDate" class="form-control" style="flex: 1;" title="Reminder Date">
+                        <input type="time" id="reminderTime" class="form-control" style="flex: 1;" title="Reminder Time">
+                    </div>
+                </div>
+
+                <!-- Alert sound -->
+                <audio id="reminderSound" src="https://assets.mixkit.co/active_storage/sfx/2869/2869-preview.mp3" preload="auto"></audio>
+
+                <ul id="todoList" class="todo-list">
+                    <!-- Tasks will be injected here by todo.js -->
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="todo.js"></script>
+</body>
+</html>
